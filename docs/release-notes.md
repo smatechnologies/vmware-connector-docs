@@ -10,6 +10,26 @@ tags:
 
 # VMWare Connector release notes
 
+There are two software components associated with the VMWare Connector, the actual VMWare Connector and the Solution Manager sub-type (ACS VMWare).
+
+# Release Notes for ACS VMWare
+
+## 25
+
+### 25.0.1
+
+### What's new
+
+:eight_spoked_asterisk: **CON-1832**: Changed POWEROPS screen to make virtual machine or virtusl mschine list selectable. Set successful completion check to Exit Code 6.
+
+### 25.0.0
+
+### What's new
+
+:white_check_mark: The initial release of the Solution Manager sub-type provided by the ACS infrastructure.
+
+# Release Notes for VMWare Connector
+
 ## 27
 
 ### 27.0.0
